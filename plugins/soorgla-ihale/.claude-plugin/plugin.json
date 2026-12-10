@@ -1,0 +1,29 @@
+{
+  "name": "soorgla-ihale",
+  "version": "0.10.0",
+  "description": "Kamu ihale hukuku (4734, 2886): ihale süreci ve kararları, şikâyet ve KİK itirazı, teminat, ihaleden yasaklama ve danışmanlık ihaleleri. Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "kamu ihale",
+    "KİK",
+    "ihale itirazı",
+    "şikâyet",
+    "4734",
+    "2886",
+    "yasaklama",
+    "teminat",
+    "aşırı düşük teklif"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

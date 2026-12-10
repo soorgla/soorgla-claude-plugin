@@ -1,0 +1,27 @@
+{
+  "name": "soorgla-ihale-turleri",
+  "version": "0.10.0",
+  "description": "Yapım, mal ve hizmet alımı ihaleleri; idari şartname, teknik şartname, yeterlik ve ihale belgelerinin hazırlanması ve incelenmesi. Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "yapım ihalesi",
+    "mal alımı",
+    "hizmet alımı",
+    "şartname",
+    "yeterlik",
+    "ihale dokümanı",
+    "iş deneyim"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

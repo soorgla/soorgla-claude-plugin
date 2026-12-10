@@ -1,65 +1,25 @@
-# soorgla Hukuk
+# soorgla — Türk hukuku eklentileri
 
-Türk hukuku için Claude eklentisi. 47 beceri ve soorgla MCP bağlayıcısı içerir; claude.ai (web, masaüstü,
-mobil), Cowork ve Claude Code'da çalışır. Beceriler hukuki soruyu değerlendirir, dilekçe ve başvuru taslağı kurar,
-süreleri ve dosyayı düzenler. Mevzuat maddesi, madde tarihçesi, Yargıtay, Danıştay, AYM, BAM, KİK, Sayıştay ve
-AİHM kararları, kurul kararları ve idari görüşler, Resmî Gazete, süre, harç, faiz, kur, TÜFE ve sosyal
-parametreler her seferinde soorgla araçlarından kaynağıyla çekilir. Beceri metinlerinde sabit tutar, oran ya da
-parasal sınır yazılı değildir.
+Claude için Türk hukuku becerileri, konu paketleri hâlinde. Her paket kendi başına kurulur ve aynı soorgla MCP bağlayıcısını kullanır; yalnız ihtiyacınız olanları ekleyin.
 
-> **Taslaktır.** Bu eklentinin ürettiği her şey avukat incelemesine sunulan bir taslaktır; hukuki görüş değildir
-> ve avukatın yerine geçmez. Avukat olmayan kullanıcıya her çıktıda "hukuki tavsiye değildir" başlığı konur ve
-> dilekçe, ihtar ya da itiraz göndermeden önce bir avukata danışması istenir. Süre ve tutarları birincil
-> kaynaktan kendiniz doğrulayın.
+| Paket | Klasör | Kapsam |
+|---|---|---|
+| soorgla Kamu İhale | [`plugins/soorgla-ihale`](plugins/soorgla-ihale) | Kamu ihale hukuku (4734, 2886): ihale süreci ve kararları, şikâyet ve KİK itirazı, teminat, ihaleden yasaklama ve danışmanlık ihaleleri. |
+| soorgla İhale Türleri ve Belgeleri | [`plugins/soorgla-ihale-turleri`](plugins/soorgla-ihale-turleri) | Yapım, mal ve hizmet alımı ihaleleri; idari şartname, teknik şartname, yeterlik ve ihale belgelerinin hazırlanması ve incelenmesi. |
+| soorgla Kamu Sözleşmeleri ve Yönetim | [`plugins/soorgla-kamu-yonetimi`](plugins/soorgla-kamu-yonetimi) | Hakediş ve kamu sözleşmeleri (4735, fiyat farkı), Sayıştay ve kamu zararı (5018, 6085), kamu personeli (657, disiplin) ve kurumlara idari başvuru dilekçeleri. |
+| soorgla İdare, İmar ve Yabancılar | [`plugins/soorgla-idare`](plugins/soorgla-idare) | İdari dava ve iptal davası (İYUK), imar ve kamulaştırma, CİMER ve bilgi edinme gibi vatandaş başvuruları, yabancılar, ikamet ve çalışma izni, vatandaşlık. |
+| soorgla Ceza ve Kanun Yolları | [`plugins/soorgla-ceza`](plugins/soorgla-ceza) | Ceza hukuku (TCK, suç vasfı, ceza hesabı, HAGB, uzlaştırma), ceza ve infaz dilekçeleri, istinaf ve temyiz, AYM ve AİHM bireysel başvurusu. |
+| soorgla Vergi ve Muhasebe | [`plugins/soorgla-vergi-muhasebe`](plugins/soorgla-vergi-muhasebe) | Vergi hukuku (VUK, vergi cezası, uzlaşma, ödeme emri, özelge) ve mali müşavir işleri: bordro, KDV, stopaj, damga, gecikme zammı, SGK gecikmesi, yılsonu. |
+| soorgla Gümrük, Dış Ticaret ve Teşvik | [`plugins/soorgla-gumruk`](plugins/soorgla-gumruk) | Gümrük ve dış ticaret (4458, kaçakçılık, kambiyo), gümrük müşaviri uygulaması (GTİP, gümrüklenmiş maliyet), yatırım teşviki ve Ar-Ge, deniz ticareti ve taşıma (CMR, navlun). |
+| soorgla Sözleşme, Şirketler ve Tüketici | [`plugins/soorgla-ticaret`](plugins/soorgla-ticaret) | Sözleşme incelemesi (TBK, TTK), şirketler ve ticaret hukuku (genel kurul, pay devri, çek, haksız rekabet, rekabet), tüketici hukuku (ayıplı mal, cayma, hakem heyeti, reklam). |
+| soorgla Bilişim, Fikri Mülkiyet ve KVKK | [`plugins/soorgla-bilisim-kvkk`](plugins/soorgla-bilisim-kvkk) | Fikri mülkiyet ve bilişim hukuku (marka, patent, telif, SMK, FSEK, 5651 erişim engeli, açık kaynak) ve kişisel verilerin korunması (KVKK). |
+| soorgla İş, SGK ve Tazminat | [`plugins/soorgla-is-tazminat`](plugins/soorgla-is-tazminat) | İş hukuku (fesih, işe iade, kıdem ve ihbar), sosyal güvenlik (SGK), tazminat ve haksız fiil (iş kazası, trafik kazası, destekten yoksunluk). |
+| soorgla Taşınmaz, Kira, Aile ve İcra | [`plugins/soorgla-ozel-hukuk`](plugins/soorgla-ozel-hukuk) | Taşınmaz ve inşaat (tapu iptali, önalım, ortaklığın giderilmesi, kat mülkiyeti, kentsel dönüşüm), kira, aile ve miras (boşanma, nafaka), icra ve iflas, konkordato. |
+| soorgla Büro İş Akışları | [`plugins/soorgla-buro`](plugins/soorgla-buro) | Hukuk bürosu iş akışları: tanışma ve büro profili, müvekkil ve dava dosyası klasörü, süre defteri ve takvim, dava kronolojisi, müvekkil mektubu ve durum özeti. |
+| soorgla Araştırma, Dilekçe ve Hesap | [`plugins/soorgla-arastirma`](plugins/soorgla-arastirma) | Genel hukuk araştırması ve karar özeti, hukuk yargılaması dilekçeleri (dava, cevap, ıslah, ihtarname), mevzuat ve Resmî Gazete takibi, tablolu belge incelemesi, faiz, süre ve harç hesapları. |
 
-## Başlarken
+Claude Code: `/plugin marketplace add soorgla/soorgla-claude-plugin`, ardından `/plugin install <paket>@soorgla`.
 
-1. Eklentiyi ekleyin, ardından eklentinin **Connectors** sekmesinden soorgla bağlayıcısını bağlayın. İlk
-   kullanımda soorgla hesabınızla giriş istenir (OAuth).
-2. Sorunu kendi cümlenizle anlatın; beceri adı yazmanız gerekmez. Örnekler:
-   - "Müvekkilim performans gerekçesiyle çıkarıldı, işe iade için ne yapmalıyım?"
-   - "Ev sahibim kira artışını yüzde 60 istiyor, yasal mı?"
-   - "Bu istinaf dilekçesinin süresini ve harcını hesapla."
-   - "İcra takibi başlatılmış, ödeme emrine nasıl itiraz ederim?"
-   - "Mart KDV'sini 20 gün geç ödedim, gecikme zammı ne kadar?"
-3. İsterseniz "kurulum yap" yazın: beş soruluk tanışmayla rolünüze (avukat, vatandaş, mali müşavir, gümrük
-   müşaviri, kamu görevlisi…) ve tarafınıza göre cevaplar kişiselleşir.
+> **Taslaktır.** Paketlerin ürettiği her şey avukat incelemesine sunulan bir taslaktır; hukuki görüş değildir ve avukatın yerine geçmez.
 
-## Beceriler
-
-- **Alan becerileri (32):** iş hukuku, sosyal güvenlik (SGK), KVKK, sözleşme incelemesi (TBK/TTK), kira,
-  tazminat ve haksız fiil, icra ve iflas, aile ve miras, kamu ihale (yapım, mal, hizmet, danışmanlık, şikâyet,
-  belgeler, teminat ve yasaklama), hakediş, idare davaları ve imar, kamu personeli, vergi, muhasebe, şirketler ve
-  ticaret, tüketici, fikri mülkiyet ve bilişim, gümrük ve dış ticaret, gümrük uygulaması, yatırım teşviki, kamu
-  mali denetimi ve Sayıştay, ceza hukuku, yabancılar ve vatandaşlık, deniz ticareti ve taşıma, taşınmaz ve inşaat.
-- **Dilekçe becerileri (6):** hukuk yargılaması (dava, cevap, ıslah, arabuluculuk, ihtarname), kanun yolları
-  (istinaf, temyiz), ceza ve infaz, idari ve kurum başvuruları, vatandaş başvuruları (CİMER, bilgi edinme, icraya
-  itiraz, tüketici hakem heyeti), AYM ve AİHM bireysel başvurusu.
-- **İş akışı becerileri (9):** tanışma ve büro profili, dosya klasörü, süre takibi ve takvim, dava kronolojisi,
-  müvekkil iletişimi, tablolu belge incelemesi, mevzuat değişikliği takibi, hesap araçları rehberi, genel hukuk
-  araştırması.
-
-## Eklenti ne çalıştırır, nereye ne gönderir
-
-- **soorgla MCP sunucusu** (`https://mcp.soorgla.com/mcp`, HTTP, OAuth): beceriler arama terimlerini, kanun ve
-  madde numaralarını, karar künyelerini, tarihleri ve hesap girdilerini (ör. tutar, tebliğ tarihi) bu sunucuya
-  gönderir ve sonuçları kaynağıyla alır. Sunucu soorgla tarafından işletilir. Gizlilik politikası:
-  <https://soorgla.com/gizlilik-politikasi/>. Olayın kendisini ya da yüklediğiniz belgeyi sunucuya göndermek becerilerin işi değildir;
-  beceriler yalnız sorgu için gereken terimleri gönderir.
-- **Ortak kurallar:** her becerinin başında kuralların kısa özeti, eklenti kökünde tam metni
-  (`ORTAK-KURALLAR.md`) vardır. Eklenti hook ya da betik çalıştırmaz.
-- **Yerel dosyalar (yalnız Claude Code):** büro profili, dosya klasörleri, süre defteri ve mevzuat takip listesi
-  `~/.claude/plugins/config/soorgla-hukuk/` altında tutulur. Bu dosyalar meslek sırrı ve kişisel veri içerebilir;
-  bulut eşitlemesi yapılan bir klasöre koymayın. claude.ai sohbetinde dosya yazılmaz; beceriler sohbette
-  saklayabileceğiniz bir kopyalama bloğu verir.
-- **Takvim:** süre takibi becerisi, bağlı bir takvim bağlayıcınız varsa son günleri önizleme gösterip yalnız
-  onayınızla takvime yazar.
-- Eklentinin kendisi telemetri toplamaz, paket indirmez, ikili dosya ya da betik çalıştırmaz.
-
-## Lisans ve uyarlama notu
-
-Apache License 2.0 (`LICENSE`). Biçim, korkuluk kuralları ve bazı iş akışları
-[anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal) deposundan (Apache 2.0, Copyright
-2026 Anthropic PBC) uyarlanmış ve değiştirilmiştir; ayrıntı `NOTICE.md` dosyasındadır. Türk hukuku içeriği
-soorgla tarafından yazılmış ve soorgla MCP ile denetlenmiştir. Bu eklenti Anthropic tarafından yayımlanmamış,
-onaylanmamış ya da desteklenmemiştir.
+Lisans: Apache License 2.0 (`LICENSE`); uyarlama notu `NOTICE.md`.

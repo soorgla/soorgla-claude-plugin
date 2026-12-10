@@ -1,0 +1,30 @@
+{
+  "name": "soorgla-ozel-hukuk",
+  "version": "0.10.0",
+  "description": "Taşınmaz ve inşaat (tapu iptali, önalım, ortaklığın giderilmesi, kat mülkiyeti, kentsel dönüşüm), kira, aile ve miras (boşanma, nafaka), icra ve iflas, konkordato. Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "tapu iptali",
+    "önalım",
+    "kat mülkiyeti",
+    "kira",
+    "tahliye",
+    "boşanma",
+    "nafaka",
+    "miras",
+    "icra",
+    "konkordato"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

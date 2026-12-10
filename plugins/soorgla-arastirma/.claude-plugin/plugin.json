@@ -1,0 +1,29 @@
+{
+  "name": "soorgla-arastirma",
+  "version": "0.10.0",
+  "description": "Genel hukuk araştırması ve karar özeti, hukuk yargılaması dilekçeleri (dava, cevap, ıslah, ihtarname), mevzuat ve Resmî Gazete takibi, tablolu belge incelemesi, faiz, süre ve harç hesapları. Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "araştırma notu",
+    "karar özeti",
+    "dilekçe",
+    "ihtarname",
+    "mevzuat takibi",
+    "Resmî Gazete",
+    "faiz hesabı",
+    "harç hesabı",
+    "tablolu inceleme"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

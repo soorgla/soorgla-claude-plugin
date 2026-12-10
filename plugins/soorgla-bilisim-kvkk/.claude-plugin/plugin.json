@@ -1,0 +1,29 @@
+{
+  "name": "soorgla-bilisim-kvkk",
+  "version": "0.10.0",
+  "description": "Fikri mülkiyet ve bilişim hukuku (marka, patent, telif, SMK, FSEK, 5651 erişim engeli, açık kaynak) ve kişisel verilerin korunması (KVKK). Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "KVKK",
+    "kişisel veri",
+    "marka",
+    "patent",
+    "telif",
+    "FSEK",
+    "SMK",
+    "erişim engeli",
+    "açık kaynak"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "soorgla-kamu-yonetimi",
+  "version": "0.10.0",
+  "description": "Hakediş ve kamu sözleşmeleri (4735, fiyat farkı), Sayıştay ve kamu zararı (5018, 6085), kamu personeli (657, disiplin) ve kurumlara idari başvuru dilekçeleri. Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "hakediş",
+    "fiyat farkı",
+    "4735",
+    "Sayıştay",
+    "kamu zararı",
+    "5018",
+    "memur",
+    "disiplin cezası",
+    "657"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "soorgla-gumruk",
+  "version": "0.10.0",
+  "description": "Gümrük ve dış ticaret (4458, kaçakçılık, kambiyo), gümrük müşaviri uygulaması (GTİP, gümrüklenmiş maliyet), yatırım teşviki ve Ar-Ge, deniz ticareti ve taşıma (CMR, navlun). Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "gümrük",
+    "GTİP",
+    "gümrük müşaviri",
+    "dış ticaret",
+    "kaçakçılık",
+    "yatırım teşviki",
+    "teknopark",
+    "navlun",
+    "konişmento",
+    "CMR"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

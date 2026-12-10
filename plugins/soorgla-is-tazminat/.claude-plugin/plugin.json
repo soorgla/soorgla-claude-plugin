@@ -1,0 +1,28 @@
+{
+  "name": "soorgla-is-tazminat",
+  "version": "0.10.0",
+  "description": "İş hukuku (fesih, işe iade, kıdem ve ihbar), sosyal güvenlik (SGK), tazminat ve haksız fiil (iş kazası, trafik kazası, destekten yoksunluk). Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "iş hukuku",
+    "işe iade",
+    "kıdem tazminatı",
+    "SGK",
+    "sosyal güvenlik",
+    "tazminat",
+    "trafik kazası",
+    "iş kazası"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

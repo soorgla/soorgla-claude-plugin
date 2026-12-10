@@ -1,0 +1,127 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "soorgla",
+  "description": "Türk hukuku için soorgla eklentileri: konu paketleri; kaynaklar soorgla MCP'den çekilir.",
+  "owner": {
+    "name": "soorgla"
+  },
+  "plugins": [
+    {
+      "name": "soorgla-ihale",
+      "displayName": "soorgla Kamu İhale",
+      "source": "./plugins/soorgla-ihale",
+      "description": "Kamu ihale hukuku (4734, 2886): ihale süreci ve kararları, şikâyet ve KİK itirazı, teminat, ihaleden yasaklama ve danışmanlık ihaleleri.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-ihale-turleri",
+      "displayName": "soorgla İhale Türleri ve Belgeleri",
+      "source": "./plugins/soorgla-ihale-turleri",
+      "description": "Yapım, mal ve hizmet alımı ihaleleri; idari şartname, teknik şartname, yeterlik ve ihale belgelerinin hazırlanması ve incelenmesi.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-kamu-yonetimi",
+      "displayName": "soorgla Kamu Sözleşmeleri ve Yönetim",
+      "source": "./plugins/soorgla-kamu-yonetimi",
+      "description": "Hakediş ve kamu sözleşmeleri (4735, fiyat farkı), Sayıştay ve kamu zararı (5018, 6085), kamu personeli (657, disiplin) ve kurumlara idari başvuru dilekçeleri.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-idare",
+      "displayName": "soorgla İdare, İmar ve Yabancılar",
+      "source": "./plugins/soorgla-idare",
+      "description": "İdari dava ve iptal davası (İYUK), imar ve kamulaştırma, CİMER ve bilgi edinme gibi vatandaş başvuruları, yabancılar, ikamet ve çalışma izni, vatandaşlık.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-ceza",
+      "displayName": "soorgla Ceza ve Kanun Yolları",
+      "source": "./plugins/soorgla-ceza",
+      "description": "Ceza hukuku (TCK, suç vasfı, ceza hesabı, HAGB, uzlaştırma), ceza ve infaz dilekçeleri, istinaf ve temyiz, AYM ve AİHM bireysel başvurusu.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-vergi-muhasebe",
+      "displayName": "soorgla Vergi ve Muhasebe",
+      "source": "./plugins/soorgla-vergi-muhasebe",
+      "description": "Vergi hukuku (VUK, vergi cezası, uzlaşma, ödeme emri, özelge) ve mali müşavir işleri: bordro, KDV, stopaj, damga, gecikme zammı, SGK gecikmesi, yılsonu.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-gumruk",
+      "displayName": "soorgla Gümrük, Dış Ticaret ve Teşvik",
+      "source": "./plugins/soorgla-gumruk",
+      "description": "Gümrük ve dış ticaret (4458, kaçakçılık, kambiyo), gümrük müşaviri uygulaması (GTİP, gümrüklenmiş maliyet), yatırım teşviki ve Ar-Ge, deniz ticareti ve taşıma (CMR, navlun).",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-ticaret",
+      "displayName": "soorgla Sözleşme, Şirketler ve Tüketici",
+      "source": "./plugins/soorgla-ticaret",
+      "description": "Sözleşme incelemesi (TBK, TTK), şirketler ve ticaret hukuku (genel kurul, pay devri, çek, haksız rekabet, rekabet), tüketici hukuku (ayıplı mal, cayma, hakem heyeti, reklam).",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-bilisim-kvkk",
+      "displayName": "soorgla Bilişim, Fikri Mülkiyet ve KVKK",
+      "source": "./plugins/soorgla-bilisim-kvkk",
+      "description": "Fikri mülkiyet ve bilişim hukuku (marka, patent, telif, SMK, FSEK, 5651 erişim engeli, açık kaynak) ve kişisel verilerin korunması (KVKK).",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-is-tazminat",
+      "displayName": "soorgla İş, SGK ve Tazminat",
+      "source": "./plugins/soorgla-is-tazminat",
+      "description": "İş hukuku (fesih, işe iade, kıdem ve ihbar), sosyal güvenlik (SGK), tazminat ve haksız fiil (iş kazası, trafik kazası, destekten yoksunluk).",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-ozel-hukuk",
+      "displayName": "soorgla Taşınmaz, Kira, Aile ve İcra",
+      "source": "./plugins/soorgla-ozel-hukuk",
+      "description": "Taşınmaz ve inşaat (tapu iptali, önalım, ortaklığın giderilmesi, kat mülkiyeti, kentsel dönüşüm), kira, aile ve miras (boşanma, nafaka), icra ve iflas, konkordato.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-buro",
+      "displayName": "soorgla Büro İş Akışları",
+      "source": "./plugins/soorgla-buro",
+      "description": "Hukuk bürosu iş akışları: tanışma ve büro profili, müvekkil ve dava dosyası klasörü, süre defteri ve takvim, dava kronolojisi, müvekkil mektubu ve durum özeti.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
+      "name": "soorgla-arastirma",
+      "displayName": "soorgla Araştırma, Dilekçe ve Hesap",
+      "source": "./plugins/soorgla-arastirma",
+      "description": "Genel hukuk araştırması ve karar özeti, hukuk yargılaması dilekçeleri (dava, cevap, ıslah, ihtarname), mevzuat ve Resmî Gazete takibi, tablolu belge incelemesi, faiz, süre ve harç hesapları.",
+      "author": {
+        "name": "soorgla"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "soorgla-ticaret",
+  "version": "0.10.0",
+  "description": "Sözleşme incelemesi (TBK, TTK), şirketler ve ticaret hukuku (genel kurul, pay devri, çek, haksız rekabet, rekabet), tüketici hukuku (ayıplı mal, cayma, hakem heyeti, reklam). Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "sözleşme",
+    "TBK",
+    "TTK",
+    "genel kurul",
+    "pay devri",
+    "çek",
+    "haksız rekabet",
+    "tüketici",
+    "ayıplı mal"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}

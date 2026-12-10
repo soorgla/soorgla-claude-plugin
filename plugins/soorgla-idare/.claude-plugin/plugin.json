@@ -1,0 +1,30 @@
+{
+  "name": "soorgla-idare",
+  "version": "0.10.0",
+  "description": "İdari dava ve iptal davası (İYUK), imar ve kamulaştırma, CİMER ve bilgi edinme gibi vatandaş başvuruları, yabancılar, ikamet ve çalışma izni, vatandaşlık. Kaynaklar soorgla araçlarından gelir; çıktılar avukat incelemesine sunulan taslaklardır.",
+  "author": {
+    "name": "soorgla"
+  },
+  "homepage": "https://soorgla.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hukuk",
+    "Türk hukuku",
+    "idari dava",
+    "iptal davası",
+    "imar",
+    "yıkım kararı",
+    "kamulaştırma",
+    "CİMER",
+    "bilgi edinme",
+    "ikamet izni",
+    "sınır dışı",
+    "vatandaşlık"
+  ],
+  "privacyPolicyUrl": "https://soorgla.com/gizlilik-politikasi/",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/soorgla/soorgla-claude-plugin",
+  "supportUrl": "https://soorgla.com/iletisim/",
+  "documentationUrl": "https://soorgla.com/ekle/claude/",
+  "termsOfServiceUrl": "https://soorgla.com/kullanim-kosullari/"
+}
