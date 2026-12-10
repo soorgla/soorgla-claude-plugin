@@ -1,6 +1,14 @@
 # soorgla — Türk hukuku eklentileri
 
-Claude için Türk hukuku becerileri, konu paketleri hâlinde. Her paket kendi başına kurulur ve aynı soorgla MCP bağlayıcısını kullanır; yalnız ihtiyacınız olanları ekleyin.
+Claude için Türk hukuku becerileri. **Önerilen: tam eklenti `soorgla-hukuk`** (47 beceri, [`plugins/soorgla-hukuk`](plugins/soorgla-hukuk)). Konu paketleri aynı becerileri alana göre böler; ikisini birlikte kurmayın.
+
+## Kurulum
+
+**claude.ai, masaüstü, Cowork:** Customize → Plugins → Add → Add marketplace → `soorgla/soorgla-claude-plugin` → **soorgla-hukuk** → Ekle. Ardından eklentinin Connectors sekmesinden soorgla bağlayıcısını bağlayın (ilk kullanımda soorgla hesabıyla giriş). Becerilerin çalışması için kod yürütme (code execution) açık olmalıdır. Team/Enterprise hesaplarında kuruluş yöneticisi eklentiyi Organization settings → Plugins & skills üzerinden ekleyebilir.
+
+**Claude Code:** `/plugin marketplace add soorgla/soorgla-claude-plugin`, ardından `/plugin install soorgla-hukuk@soorgla`.
+
+## Konu paketleri
 
 | Paket | Klasör | Kapsam |
 |---|---|---|
@@ -17,8 +25,6 @@ Claude için Türk hukuku becerileri, konu paketleri hâlinde. Her paket kendi b
 | soorgla Taşınmaz, Kira, Aile ve İcra | [`plugins/soorgla-ozel-hukuk`](plugins/soorgla-ozel-hukuk) | Taşınmaz ve inşaat (tapu iptali, önalım, ortaklığın giderilmesi, kat mülkiyeti, kentsel dönüşüm), kira, aile ve miras (boşanma, nafaka), icra ve iflas, konkordato. |
 | soorgla Büro İş Akışları | [`plugins/soorgla-buro`](plugins/soorgla-buro) | Hukuk bürosu iş akışları: tanışma ve büro profili, müvekkil ve dava dosyası klasörü, süre defteri ve takvim, dava kronolojisi, müvekkil mektubu ve durum özeti. |
 | soorgla Araştırma, Dilekçe ve Hesap | [`plugins/soorgla-arastirma`](plugins/soorgla-arastirma) | Genel hukuk araştırması ve karar özeti, hukuk yargılaması dilekçeleri (dava, cevap, ıslah, ihtarname), mevzuat ve Resmî Gazete takibi, tablolu belge incelemesi, faiz, süre ve harç hesapları. |
-
-Claude Code: `/plugin marketplace add soorgla/soorgla-claude-plugin`, ardından `/plugin install <paket>@soorgla`.
 
 > **Taslaktır.** Paketlerin ürettiği her şey avukat incelemesine sunulan bir taslaktır; hukuki görüş değildir ve avukatın yerine geçmez.
 

@@ -7,6 +7,15 @@
   },
   "plugins": [
     {
+      "name": "soorgla-hukuk",
+      "displayName": "soorgla Hukuk (tam)",
+      "source": "./plugins/soorgla-hukuk",
+      "description": "Türk hukuku için 47 beceri: iş, kira, icra, aile ve miras, vergi, KVKK, kamu ihale, idare, ceza ve daha fazlası; dilekçe ve başvuru taslakları, süre takibi, müvekkil yazışması. Mevzuat, Yargıtay ve Danıştay kararları, Resmî Gazete, süre ve harç soorgla araçlarından kaynağıyla gelir. Çıktılar avukat incelemesine sunulan taslaklardır.",
+      "author": {
+        "name": "soorgla"
+      }
+    },
+    {
       "name": "soorgla-ihale",
       "displayName": "soorgla Kamu İhale",
       "source": "./plugins/soorgla-ihale",
