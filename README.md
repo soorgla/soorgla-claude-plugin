@@ -8,6 +8,10 @@ Claude için Türk hukuku becerileri. **Önerilen: tam eklenti `soorgla-hukuk`**
 
 **Claude Code:** `/plugin marketplace add soorgla/soorgla-claude-plugin`, ardından `/plugin install soorgla-hukuk@soorgla`.
 
+**Diğer yapay zekâ araçları (Cursor, Codex vb.) — [skills.sh](https://skills.sh/soorgla/soorgla-claude-plugin):** `npx skills add soorgla/soorgla-claude-plugin`. Tek bir beceri için sonuna `--skill kira-hukuku` gibi ad ekleyin. Bu yol **yalnız becerileri** kurar; karar, mevzuat ve hesap araçları için soorgla'yı ayrıca bağlayın: aracınızın bağlantı ayarına `https://mcp.soorgla.com/mcp` adresini ekleyip soorgla hesabınızla giriş yapın. Claude Code'da: `claude mcp add --transport http soorgla https://mcp.soorgla.com/mcp`, ardından `/mcp` ile giriş.
+
+Hangi yolla kurarsanız kurun, [soorgla.com](https://soorgla.com) hesabı gerekir.
+
 ## Konu paketleri
 
 | Paket | Klasör | Kapsam |
